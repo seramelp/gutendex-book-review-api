@@ -1,0 +1,9 @@
+services:
+  book-review-api:
+    build: .
+    container_name: book-review-api
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
