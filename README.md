@@ -47,7 +47,7 @@ docker compose up --build
 
 For a detailed explanation of the application's architecture, project structure, design decisions, request flow, database design, and implementation details, please refer to:
 
-**📄 IMPLEMENTATION_NOTES.md**
+[IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md)
 
 This document includes:
 
